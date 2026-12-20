@@ -3,7 +3,7 @@
 Name:           cosmic-comp
 Version:        1.12.0
 #define beta beta.7
-Release:        %{?beta:0.%{beta}.}1
+Release:        %{?beta:0.%{beta}.}2
 Summary:        Compositor for the COSMIC DE
 License:        GPL-3.0-only
 Group:          Desktop/COSMIC
