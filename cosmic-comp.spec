@@ -11,6 +11,8 @@ URL:            https://github.com/pop-os/cosmic-comp
 Source0:        https://github.com/pop-os/cosmic-comp/archive/epoch-%{version}%{?beta:-%{beta}}/%{name}-epoch-%{version}%{?beta:-%{beta}}.tar.gz
 Source1:        vendor.tar.xz
 Source2:        cargo_config
+# Switch from libdisplay-info-rs to fork that supporting 0.4.0. Patch from Arch Linux.
+Patch0:		https://gitlab.archlinux.org/archlinux/packaging/packages/cosmic-comp/-/blob/main/switch_to_libdisplay-info-rs_0.4.0_fork.patch
 
 BuildRequires:  rust-packaging
 BuildRequires:  make

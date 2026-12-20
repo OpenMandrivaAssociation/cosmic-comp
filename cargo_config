@@ -6,6 +6,11 @@ git = "https://github.com/Drakulix/id-tree.git"
 branch = "feature/copy_clone"
 replace-with = "vendored-sources"
 
+[source."git+https://github.com/PolyMeilex/libdisplay-info-rs?branch=libdisplay-0.4"]
+git = "https://github.com/PolyMeilex/libdisplay-info-rs"
+branch = "libdisplay-0.4"
+replace-with = "vendored-sources"
+
 [source."git+https://github.com/Smithay/smithay-egui.git?rev=6511552"]
 git = "https://github.com/Smithay/smithay-egui.git"
 rev = "6511552"
