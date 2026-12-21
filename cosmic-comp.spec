@@ -36,9 +36,11 @@ BuildRequires:  pkgconfig(xkbcommon)
 %{summary}.
 
 %prep
-%autosetup -n %{name}-epoch-%{version}%{?beta:-%{beta}} -a1 -p1
+%autosetup -n %{name}-epoch-%{version}%{?beta:-%{beta}} -a1 
+#-p1
 mkdir .cargo
 cp %{SOURCE2} .cargo/config
+%autopatch -p1
 
 %build
 just build-release
